@@ -92,7 +92,7 @@ The project successfully analyzes customer churn patterns and builds a Machine L
 [Click here to try the app](https://customer-churn-prediction-cywaujuxactrxiolhajj58.streamlit.app)
 
 ## 📸 Dashboard Preview
-![Dashboard](dashboard.png)
+![Dashboard](dashboard.png) 
 
 
 
